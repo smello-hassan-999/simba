@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#FFB547">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Simba | ملابس أطفال</title>
+<style>
+:root{--sun:#FFB547;--sun2:#FFE3A8;--sky:#4FB3E8;--sky2:#D8F0FC;--pink:#F77FA9;--pink2:#FFDCE8;--ink:#2B2A33;--mut:#7B7A86;--bg:#FFFBF3}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:560px;margin:0 auto;padding:0 16px 40px}
+header{padding:22px 0 8px;text-align:center}
+.logo{display:inline-flex;align-items:center;gap:10px}
+.logo .m{width:54px;height:54px;border-radius:18px;background:var(--sun);display:grid;place-items:center;font-size:32px;box-shadow:0 4px 0 #E39A2C}
+.logo b{font-size:34px;letter-spacing:1px;font-family:Georgia,"Trebuchet MS",sans-serif}
+.tag{color:var(--mut);font-size:14px;margin:6px 0 0}
+.search{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0}
+.search input{width:100%;border:2px solid #F0E6D2;border-radius:16px;padding:13px 16px;font:inherit;font-size:16px;background:#fff;outline:none}
+.search input:focus{border-color:var(--sun)}
+.tabs{display:flex;gap:8px;margin:6px 0 12px}
+.tab{flex:1;border:0;border-radius:14px;padding:12px 4px;font:inherit;font-weight:700;font-size:15px;background:#fff;color:var(--ink);border:2px solid #F0E6D2;cursor:pointer}
+.tab.on[data-s=all]{background:var(--sun);border-color:var(--sun)}
+.tab.on[data-s=boys]{background:var(--sky);border-color:var(--sky);color:#fff}
+.tab.on[data-s=girls]{background:var(--pink);border-color:var(--pink);color:#fff}
+.hero{display:grid;gap:14px;margin:8px 0 18px}
+.big{border:0;border-radius:26px;padding:26px 20px;text-align:right;font:inherit;cursor:pointer;display:flex;align-items:center;justify-content:space-between;color:#fff}
+.big.b{background:linear-gradient(135deg,#4FB3E8,#2F8FD0);box-shadow:0 6px 0 #2478B3}
+.big.g{background:linear-gradient(135deg,#F77FA9,#E85A8D);box-shadow:0 6px 0 #C94574}
+.big h2{margin:0;font-size:30px}.big p{margin:4px 0 0;font-size:14px;opacity:.95}
+.big .e{display:grid}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:2px solid #F0E6D2;background:#fff;border-radius:999px;padding:8px 16px;font:inherit;font-size:14px;cursor:pointer}
+.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+h3{margin:6px 0 10px;font-size:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:20px;padding:10px;border:2px dashed #E5D9C0}
+.card .ph{aspect-ratio:1;border-radius:14px;display:grid;place-items:center;font-size:40px;text-align:center}
+.card.boys .ph{background:var(--sky2)}.card.girls .ph{background:var(--pink2)}
+.card .n{font-weight:700;margin:8px 4px 2px;font-size:15px}
+.card .s{margin:0 4px 4px;color:var(--mut);font-size:12.5px;line-height:1.5}
+.note{background:var(--sun2);border-radius:16px;padding:12px 14px;font-size:13.5px;margin:12px 0;line-height:1.6}
+.empty{text-align:center;color:var(--mut);padding:30px 0}
+footer{text-align:center;color:var(--mut);font-size:12.5px;margin-top:28px}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <div class="logo"><div class="m"><svg viewBox="0 0 64 64" width="42" height="42"><circle cx="32" cy="32" r="28" fill="#E39A2C"/><circle cx="32" cy="34" r="19" fill="#FFE3A8"/><circle cx="25" cy="31" r="2.6" fill="#2B2A33"/><circle cx="39" cy="31" r="2.6" fill="#2B2A33"/><ellipse cx="32" cy="38" rx="4" ry="3" fill="#F77FA9"/><path d="M26 44q6 5 12 0" stroke="#2B2A33" stroke-width="2" fill="none" stroke-linecap="round"/><circle cx="17" cy="19" r="6" fill="#E39A2C"/><circle cx="47" cy="19" r="6" fill="#E39A2C"/></svg></div><b>Simba</b></div>
+ <p class="tag">ملابس أطفال بألوان الفرحة</p>
+</header>
+<div class="search"><input id="q" type="search" placeholder="ابحث عن قطعة أو قسم..." autocomplete="off"></div>
+<div class="tabs">
+ <button class="tab on" data-s="all">الكل</button>
+ <button class="tab" data-s="boys">أولادي</button>
+ <button class="tab" data-s="girls">بناتي</button>
+</div>
+<section id="home" class="hero">
+ <button class="big b" data-go="boys"><div><h2>أولادي</h2><p>ملابس الأولاد</p></div><div class="e"><svg viewBox="0 0 64 64" width="60" height="60"><path d="M22 8l-16 10 7 11 7-4v31h24V25l7 4 7-11-16-10q-3 6-10 6t-10-6z" fill="rgba(255,255,255,.9)" stroke="#2F8FD0" stroke-width="3" stroke-linejoin="round"/></svg></div></button>
+ <button class="big g" data-go="girls"><div><h2>بناتي</h2><p>ملابس البنات</p></div><div class="e"><svg viewBox="0 0 64 64" width="60" height="60"><path d="M24 6h16l-2 14 4 6 12 32H10l12-32 4-6z" fill="#fff" stroke="#E85A8D" stroke-width="3" stroke-linejoin="round"/></svg></div></button>
+</section>
+<div id="chips" class="chips"></div>
+<h3 id="title"></h3>
+<div class="note">المنتجات والأسعار والصور هتتضاف قريب. الأماكن الفاضية دي مجرد شكل مبدئي للتطبيق.</div>
+<div id="grid" class="grid"></div>
+<div id="empty" class="empty hide">مفيش نتيجة للبحث ده</div>
+<footer>Simba · ملابس أطفال</footer>
+</div>
+<script>
+var CATS=["الكل","تيشيرتات","بناطيل","أطقم","جاكيتات","أحذية","اكسسوارات"];
+var sec="all",cat="الكل",q="";
+var NAMES={boys:"أولادي",girls:"بناتي"};
+var SHIRT='<svg viewBox="0 0 64 64" width="64" height="64"><path d="M22 8l-16 10 7 11 7-4v31h24V25l7 4 7-11-16-10q-3 6-10 6t-10-6z" fill="#fff" stroke="#2F8FD0" stroke-width="3" stroke-linejoin="round"/></svg>',DRESS='<svg viewBox="0 0 64 64" width="64" height="64"><path d="M24 6h16l-2 14 4 6 12 32H10l12-32 4-6z" fill="#fff" stroke="#E85A8D" stroke-width="3" stroke-linejoin="round"/></svg>';var items=[];
+["boys","girls"].forEach(function(s){CATS.slice(1).forEach(function(c){for(var i=1;i<=2;i++)items.push({s:s,c:c,i:i})})});
+function draw(){
+ document.querySelectorAll(".tab").forEach(function(t){t.classList.toggle("on",t.dataset.s===sec)});
+ document.getElementById("home").classList.toggle("hide",sec!=="all"||q!=="");
+ document.getElementById("title").textContent=sec==="all"?"كل الأقسام":"قسم "+NAMES[sec];
+ var ch=document.getElementById("chips");ch.innerHTML="";
+ CATS.forEach(function(c){var b=document.createElement("button");b.className="chip"+(c===cat?" on":"");b.textContent=c;b.onclick=function(){cat=c;draw()};ch.appendChild(b)});
+ var g=document.getElementById("grid");g.innerHTML="";var n=0;
+ items.forEach(function(it){
+  if(sec!=="all"&&it.s!==sec)return;
+  if(cat!=="الكل"&&it.c!==cat)return;
+  var hay=NAMES[it.s]+" "+it.c;
+  if(q&&hay.indexOf(q)<0)return;
+  n++;
+  var d=document.createElement("div");d.className="card "+it.s;
+  d.innerHTML='<div class="ph">'+(it.s==="boys"?SHIRT:DRESS)+'</div><div class="n">'+it.c+' - '+NAMES[it.s]+'</div><div class="s">مكان المنتج<br>الصورة والسعر قريباً</div>';
+  g.appendChild(d)});
+ document.getElementById("empty").classList.toggle("hide",n>0);
+}
+document.querySelectorAll(".tab").forEach(function(t){t.onclick=function(){sec=t.dataset.s;go()}});
+document.querySelectorAll("[data-go]").forEach(function(t){t.onclick=function(){sec=t.dataset.go;go()}});
+document.getElementById("q").oninput=function(e){q=e.target.value.trim();draw()};
+function go(){cat="الكل";location.hash=sec;draw();window.scrollTo(0,0)}
+var h=location.hash.slice(1);if(h==="boys"||h==="girls")sec=h;
+draw();
+</script>
+</body>
+</html>
